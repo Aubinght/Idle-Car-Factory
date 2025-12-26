@@ -5,6 +5,15 @@
 </p>
 
 ---
+> I co-developed this project with Antoine Chosson and Ferdinand Fleury David (original repository: https://github.com/Antoinechss/Idle-Car-Factory), contributing significantly to both game logic and UI.
+
+## My Contributions
+
+- Implementation of core gameplay mechanics (buy, build, sell, reset)
+- UI development using Imagine++ (buttons, HUD, real-time feedback)
+- Budget management and economic logic
+- Refactoring and structuring of the C++ codebase
+- Debugging and testing
 
 ## Overview
 
